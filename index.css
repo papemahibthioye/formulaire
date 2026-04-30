@@ -25,6 +25,19 @@
     height: 20px;
     border-radius: 5px;
 }
+.b12{
+    display: flex;
+    align-items: center;
+}
+
+.bore{
+    border: 2px solid black;
+    width: ;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    border: 10px;
+}
 
 
 .a1 input{
