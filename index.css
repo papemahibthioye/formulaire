@@ -8,6 +8,8 @@
     
    
 }
+
+
 .bl1{
     display: flex;
     align-items: center;
@@ -15,15 +17,17 @@
 
 }
 .b11{
-     border: solid 2px black;
+     border: solid 4px orangered;
      width:20px ;
      height:20px ;
      border-radius: 5px;
 }
+
 .b11 img{
     width: 20px;
     height: 20px;
-    border-radius: 5px;
+    /* border-radius: 5px; */
+    
 }
 .b12{
     display: flex;
@@ -124,7 +128,13 @@
     justify-content: space-around;
     align-items: center;
     padding: 30px;
+    
 }
+.b5 a{
+    text-decoration: none;
+    color: black;
+}
+
 .b5 p font{
     color:red;
 }
